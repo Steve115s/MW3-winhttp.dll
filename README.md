@@ -7,6 +7,6 @@ Once you copied and renamed it open up the file compatibilitytool.vdf and change
 Then its just a matter of replacing the winhttp.dll which will be found in /home/deck/.steam/steam/compatibilitytools.d/WHATEVER YOU CALLED YOUR FOLDER/files/lib/wine/x86_64-windows
 Restart Steam and set uour compatibility layer to the tool you just made. Launch the game and enjoy
 
-Another way is you can place in the game directory and create a dll override either through Protontricks or by adding on as a launch option
+Another way is you can place in the game directory and create a dll override either through Protontricks or by adding a launch option
 WINEDLLOVERRIDES="winhttp=n,b" %command%
 
